@@ -1,0 +1,20 @@
+{
+  "allFiles": [
+    {
+      "file": "/storage/emulated/0/AndroidIDEProjects/app/src/main/jni/MafiaPKJaat.cpp",
+      "selection": {
+        "end": {
+          "column": 39,
+          "index": 1698,
+          "line": 29
+        },
+        "start": {
+          "column": 39,
+          "index": 1698,
+          "line": 29
+        }
+      }
+    }
+  ],
+  "selectedFile": "/storage/emulated/0/AndroidIDEProjects/app/src/main/jni/MafiaPKJaat.cpp"
+}

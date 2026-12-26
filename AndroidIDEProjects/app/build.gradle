@@ -1,0 +1,24 @@
+apply plugin: 'com.android.application'
+
+android {
+    ndkVersion "29.0.14206865"
+    compileSdk 33
+
+    defaultConfig {
+        applicationId "com.jaat.mafiapk"
+        minSdk 21
+        targetSdk 33
+        versionCode 1
+        versionName "1.0"
+    }
+
+    externalNativeBuild {
+        ndkBuild {
+            path "src/main/jni/Android.mk"
+        }
+    }
+}
+
+dependencies {
+    implementation fileTree(dir: 'libs', include: ['*.jar'])
+}
